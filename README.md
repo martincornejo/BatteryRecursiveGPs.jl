@@ -46,6 +46,7 @@ The scripts, in order:
 2. `yuasa/scripts/hyperparams.jl`: distributed hyperparameter selection for all cell and lumped-module models.
 3. `yuasa/scripts/main.jl`: the main analysis, fits every cell and module, derives the SOH and SOC results, and produces the paper figures.
 4. `yuasa/scripts/validation.jl`: validates the reconstructed OCV curves against the reference measurement.
+5. `yuasa/scripts/sensitivity.jl`: tests which parameters can be identified reliably from the field data, and how inaccurate values affect the reconstructed OCV and R1 curves.
 
 `yuasa/scripts/animation.jl` renders the learning animation shown above.
 
